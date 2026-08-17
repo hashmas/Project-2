@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservation | Yūgen</title>
+    <meta name="description" content="Reserve your table at Yūgen for an intimate Japanese fine dining evening." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="transition-screen" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" data-transition="true">
+        <span>Yūgen</span>
+        <small>Japanese Fine Dining</small>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html" data-transition="true">Home</a>
+        <a href="menu.html" data-transition="true">Menu</a>
+        <a href="chef.html" data-transition="true">Chef</a>
+        <a href="reservation.html" class="active" data-transition="true">Reservation</a>
+        <a href="gallery.html" data-transition="true">Gallery</a>
+        <a href="contact.html" data-transition="true">Contact</a>
+      </nav>
+      <a class="nav-pill" href="reservation.html" data-transition="true">Reserve</a>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-hero reveal">
+        <p class="eyebrow">Reserve your evening</p>
+        <h1>Private dining and intimate service await.</h1>
+        <p>Reservations are recommended for chef's table seating and seasonal tasting experiences.</p>
+      </section>
+
+      <section class="section reservation-layout reveal">
+        <form class="card glass form-card">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Date
+            <input type="date" />
+          </label>
+          <label>
+            Guests
+            <select>
+              <option>2 Guests</option>
+              <option>4 Guests</option>
+              <option>6 Guests</option>
+            </select>
+          </label>
+          <button class="btn primary" type="submit">Request reservation</button>
+        </form>
+        <div class="card highlight-card">
+          <h3>Dining details</h3>
+          <ul>
+            <li>Doors open at 6:30 PM</li>
+            <li>Chef's tasting from 7:00 PM</li>
+            <li>Dress code: cocktail attire</li>
+            <li>Valet and private parking available</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>We confirm reservations within 24 hours</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

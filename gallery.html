@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Yūgen</title>
+    <meta name="description" content="Browse the interior, plating, and ambiance of Yūgen." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="transition-screen" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="index.html" data-transition="true">
+        <span>Yūgen</span>
+        <small>Japanese Fine Dining</small>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html" data-transition="true">Home</a>
+        <a href="menu.html" data-transition="true">Menu</a>
+        <a href="chef.html" data-transition="true">Chef</a>
+        <a href="reservation.html" data-transition="true">Reservation</a>
+        <a href="gallery.html" class="active" data-transition="true">Gallery</a>
+        <a href="contact.html" data-transition="true">Contact</a>
+      </nav>
+      <a class="nav-pill" href="reservation.html" data-transition="true">Reserve</a>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-hero reveal">
+        <p class="eyebrow">Gallery</p>
+        <h1>The mood of modern Japanese luxury.</h1>
+        <p>Explore the candlelit interiors, plated artistry, and serene details of the dining room.</p>
+      </section>
+
+      <section class="section gallery-grid reveal">
+        <figure class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80" alt="Luxury dining room interior" />
+        </figure>
+        <figure class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Chef plating a refined dish" />
+        </figure>
+        <figure class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=900&q=80" alt="Elegant dessert presentation" />
+        </figure>
+        <figure class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Noble cocktail and fine dining setting" />
+        </figure>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Private events and bespoke tasting evenings available</p>
+    </footer>
+
+    <div class="lightbox" aria-hidden="true">
+      <button class="lightbox-close" type="button">×</button>
+      <img src="" alt="Expanded gallery view" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
